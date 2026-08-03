@@ -1,0 +1,10 @@
+{
+  "description": "This visually stunning web application features vibrant animations and elegant UI, tailored for Sagittarius enthusiasts seeking an engaging online experience.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
