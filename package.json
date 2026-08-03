@@ -7,8 +7,8 @@
     "dev": "vite --host 0.0.0.0",
     "build": "vite build",
     "build:github": "BASE_PATH=/Sagittarius/ vite build",
-    "build:gitee": "BASE_PATH=/sagittarius1/ vite build",
-    "deploy:gitee": "bash scripts/deploy-gitee.sh",
+    "build:static": "BASE_PATH=/ vite build",
+    "package:static": "bash scripts/package-static.sh",
     "preview": "vite preview",
     "format": "oxfmt"
   },
